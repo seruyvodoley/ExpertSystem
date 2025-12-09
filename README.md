@@ -64,21 +64,6 @@ pip install pyinstaller
 pyinstaller --onefile --windowed expert_system.py
 ```
 
-## Структура проекта
-
-```
-expert-system-cf/
-│
-├─ expert_system.py       # главный скрипт
-├─ knowledge_examples/    # примеры баз знаний (JSON)
-│   ├─ cold_flu.json
-│   ├─ car_diagnosis.json
-│   ├─ plants.json
-│   └─ computer.json
-├─ requirements.txt       # зависимости
-└─ README.md              # документация
-```
-
 ---
 
 ## Примеры использования
